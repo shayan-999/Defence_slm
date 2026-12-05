@@ -1,0 +1,2 @@
+[Task 1 Acronyms] Train: 0 | Raw Test: 0 | Exact leaks removed: 0 | 8-gram leaks removed: 0 | Final Clean Test: 0
+[Task 2 Summaries] Train: 0 | Raw Test: 0 | Exact leaks removed: 0 | 8-gram leaks removed: 0 | Final Clean Test: 0

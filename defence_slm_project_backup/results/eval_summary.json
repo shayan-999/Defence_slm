@@ -1,0 +1,23 @@
+[
+  {
+    "Model": "Base Qwen2.5-1.5B (Zero-Shot)",
+    "Task 1 Overall Acc": "0.0%",
+    "Task 1 Ambiguous Acc": "0.0%",
+    "Task 2 <=120w Pass": "100.0%",
+    "Avg Latency": "1.96s"
+  },
+  {
+    "Model": "Base Qwen2.5-1.5B (Few-Shot)",
+    "Task 1 Overall Acc": "0.0%",
+    "Task 1 Ambiguous Acc": "0.0%",
+    "Task 2 <=120w Pass": "100.0%",
+    "Avg Latency": "1.71s"
+  },
+  {
+    "Model": "Fine-Tuned Defence SLM (QLoRA)",
+    "Task 1 Overall Acc": "66.7%",
+    "Task 1 Ambiguous Acc": "66.7%",
+    "Task 2 <=120w Pass": "100.0%",
+    "Avg Latency": "3.43s"
+  }
+]
